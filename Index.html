@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Admin Dashboard</title>
+</head>
+<body class="bg-orange-50">
+
+    <!-- SideNav -->
+     <div class="w-[300px] h-[100vh] bg-white space-y-11 pt-25 fixed">
+
+
+     <div class="flex space-x-4 pl-8  hover:bg-orange-200 hover:rounded-2xl hover:w-70 hover:h-20 items-center hover:mx-2">
+        <i class="fa-solid fa-grip text-orange-500 text-2xl pt-2"></i>
+        <h1 class="text-2xl font-light font-sans">Dashboard</h1>
+     </div>
+        
+
+     <div class="flex space-x-4 pl-8  hover:bg-orange-200 hover:rounded-2xl hover:w-70 hover:h-20 items-center hover:mx-2">
+        <i class="fa-solid fa-bars text-orange-500 text-2xl pt-2"></i>
+        <h1 class="text-2xl font-light font-sans">Menu</h1>
+     </div>
+        
+     <div class="flex space-x-4 pl-8 hover:bg-orange-200 hover:rounded-2xl hover:w-70 hover:h-20 items-center hover:mx-2">
+        <i class="fa-solid fa-cart-shopping text-orange-500 text-2xl pt-2"></i>
+        <h1 class="text-2xl font-light font-sans">Orders</h1>
+     </div>
+        
+     <div class="flex space-x-4 pl-8 hover:bg-orange-200 hover:rounded-2xl hover:w-70 hover:h-20 items-center hover:mx-2">
+        <i class="fa-solid fa-utensils text-orange-500 text-2xl pt-2"></i>
+        <h1 class="text-2xl font-light font-sans">Restaurants</h1>
+     </div>
+        
+
+     <div class="flex space-x-4 pl-8 hover:bg-orange-200 hover:rounded-2xl hover:w-70 hover:h-20 items-center hover:mx-2">
+        <i class="fa-solid fa-users text-orange-500 text-2xl pt-2"></i>
+        <h1 class="text-2xl font-light font-sans">Customers</h1>
+     </div>
+        
+
+     <div class="flex space-x-4 pl-8 hover:bg-orange-200 hover:rounded-2xl hover:w-70 hover:h-20 items-center hover:mx-2">
+        <i class="fa-solid fa-gear text-orange-500 text-2xl pt-2"></i>
+        <h1 class="text-2xl font-light font-sans">Settings</h1>
+     </div>
+        
+    </div>
+
+      <!-- Section Two -->
+  <div class="flex ml-90 space-x-5 ">
+   
+   <!-- Right -->
+    <!-- Box One -->
+        <div class="flex w-[350px] h-[130px] bg-white rounded-xl mt-20 items-center pl-8 shadow-orange-100 shadow-md hover:bg-orange-200">
+        <i class="fa-solid fa-cart-shopping text-4xl items-center pt-2 text-orange-500"></i>
+        <div class="pl-5">
+        <h6 class="text-gray-500">Total Orders</h6>
+        <h1 class="text-2xl font-bold">85%</h1>
+        </div>
+    </div>
+
+
+    <div class="flex w-[350px] h-[130px] bg-white rounded-xl  mt-20 items-center pl-8 shadow-orange-100 shadow-md hover:bg-orange-200">
+      <i class="fa-solid fa-utensils text-orange-500 text-4xl pt-2 items-center"></i>
+      <div class="pl-5">
+      <h6 class="text-gray-500">Total Customers</h6>
+      <h1 class="text-2xl font-bold">30%</h1>
+      </div>
+  </div>
+
+
+
+  <div class="flex w-[350px] h-[130px] bg-white rounded-xl  mt-20 items-center pl-8 shadow-orange-100 shadow-md hover:bg-orange-200">
+   <i class="fa-solid fa-hand-holding-dollar text-4xl items-center pt-2 text-orange-500"></i>
+   <div class="pl-5">
+   <h6 class="text-gray-500">Total Revenue</h6>
+   <h1 class="text-2xl font-bold">62%</h1>
+   </div>
+</div>
+
+</div>
+
+
+<!-- Section Three charts -->
+ <!--charts -->
+<div class="flex ml-90 space-x-40 mt-40">
+<!-- Circle -->
+<div class="flex space-x-10">
+
+<div class="space-y-5 mt-16">
+   
+<div class="flex space-x-4">
+   <div class="w-[30px] h-[15px] mt-2 bg-red-500 rounded-md"></div>
+   <h1 class="text-xl font-sans font-light">Order <span class="font-semibold text-red-500"> 85% </span></h1>
+</div>
+
+
+
+<div class="flex space-x-4">
+   <div class="w-[30px] h-[15px] mt-2 bg-green-500 rounded-md"></div>
+   <h1 class="text-xl font-sans font-light">Customers <span class="font-semibold text-green-500"> 30% </span></h1>
+</div>
+
+
+
+<div class="flex space-x-4">
+   <div class="w-[30px] h-[15px] mt-2 bg-sky-500 rounded-md"></div>
+   <h1 class="text-xl font-sans font-light">Revenue <span class="font-semibold text-sky-500"> 62% </span></h1>
+</div>
+
+
+</div>
+<div class="w-[250px] h-[250px] rounded-full bg-teal-700"></div>
+</div>
+<!-- Graph -->
+<div class="flex w-[400px] h-[200px] border-1 border-gray-400 border-t-0 space-x-9  ">
+<div class="w-[25px] h-[200px] bg-red-400 rounded-t-full ml-2"></div>
+<div class="w-[25px] h-[100px] bg-green-500 rounded-t-full ml-2 mt-25"></div>
+<div class="w-[25px] h-[150px] bg-orange-500 rounded-t-full ml-2 mt-12"></div>
+<div class="w-[25px] h-[120px] bg-sky-500 rounded-t-full ml-2 mt-20"></div>
+<div class="w-[25px] h-[103px] bg-yellow-500 rounded-t-full ml-2 mt-24"></div>
+<div class="w-[25px] h-[15px] bg-teal-500 rounded-t-full ml-2 mt-46"></div>
+
+
+
+ </div>
+</div>
+</body>
+</html>
